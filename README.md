@@ -4,6 +4,8 @@ Meteor Client Translation，Meteor Client need Fabric.
 
 [Meteor Client 官网](https://meteorclient.com/)
 
+[notebot 用音符盒弹奏千本樱教程](https://www.minebbs.com/threads/java.30038/?u_atoken=6a806bb9-1fe9-447d-39c9-6fbda6ec000e&u_asig=7544532617868010817688089e)
+
 | 模块/项 [ID] | 功能介绍 (详细汉化) |
 | --- | --- |
 | **[air-jump]** | **空中跳跃**：允许你在空气中像踩在方块上一样跳跃。 |
